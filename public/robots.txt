@@ -1,0 +1,10 @@
+# robots.txt
+User-agent: *
+Allow: /
+
+# Disallow admin or private pages (sesuaikan)
+Disallow: /admin/
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://rsunirwana.id/sitemap.xml
